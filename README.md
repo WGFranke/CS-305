@@ -8,3 +8,8 @@ The most helpful part of the assessment was using dependency-check report to see
 
 I increased security layers by looking at structural changes. I proposed spring-boot-starter-security to enforce authentication. I also recommended using other testing tools early in development to catch any vulnerabilites from the beginning. 
 
+To ensure the application remained functional and secure after refectoring I ran a regression test to ensure features still worked. After refactoring the code I ran another dependency-check to see if new vulnerabilites were introduced.
+
+Maven and dependency checks will help be very helpful in future. I am excited to use/learn more about Maven for assignments and personal projects in the future!
+
+This project taught me a lot and gave me great knowledge to share with future job prospects. Showing I have the skills to run a dependency check and read the results show I can implement what I learn. I also had a lot of points in the project I got stuck on. Sharing my critical thinking skills and problem solving skills to future employers will show them I am able to push through problems and not get discouraged by them. 
